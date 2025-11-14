@@ -1,0 +1,32 @@
+   body {
+      background-color: white;
+      font-family: Arial, sans-serif;
+      margin-top: 50px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 50%;
+      background-color: #f0f8ff;
+      box-shadow: 0 0 10px rgb(35, 34, 34);
+    }
+    th, td {
+      border: 2px solid #003366;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background-color: #003366;
+      color: white;
+    }
+    .red { 
+      color: red;
+       font-weight: bold; 
+      }
+    .yellow { 
+      color: orange;
+       font-weight: bold; 
+      }
+    .green { 
+      color: green; 
+      font-weight: bold; 
+    }
